@@ -5,9 +5,39 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.22.10"
+    "version": "3.25.0"
   },
   "entries": [
+    {
+      "id": "20261126-202136-141r",
+      "title": "Carvis Onachrono, Carvista",
+      "commanders": [
+        "Carvis Onachrono",
+        "Carvista"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-11-26T09:21:36.000Z",
+      "dateEnd": "2026-11-26T15:10:04.636Z",
+      "dateLabel": "11/26/2026, 8:21:36 PM - 11/27/2026, 2:10:04 AM",
+      "url": "https://carvis-sns.github.io/ipickle/?report=20261126-202136-141r",
+      "publishedBy": "carvis-SnS",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 74,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 15
+      }
+    },
     {
       "id": "20261028-214042-qxae",
       "title": "Carvista",
