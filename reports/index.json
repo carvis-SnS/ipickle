@@ -5,9 +5,44 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.2"
+    "version": "3.32.0"
   },
   "entries": [
+    {
+      "id": "20261206-032041-zdja",
+      "title": "Carvis Onachrono, Xöthic Foldwaves",
+      "commanders": [
+        "Carvis Onachrono",
+        "Xöthic Foldwaves"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-05T16:20:41.000Z",
+      "dateEnd": "2026-12-05T17:20:33.149Z",
+      "dateLabel": "12/6/2026, 3:20:41 AM - 12/6/2026, 4:20:33 AM",
+      "url": "https://carvis-sns.github.io/ipickle/?report=20261206-032041-zdja",
+      "publishedBy": "carvis-SnS",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 100,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 12,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 16,
+        "avgEnemySize": 33
+      }
+    },
     {
       "id": "20261204-040158-nahv",
       "title": "Carvista",
