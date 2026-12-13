@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261213-031855-lkrj",
+      "title": "Carvis Ona Enge, Carvista",
+      "commanders": [
+        "Carvis Ona Enge",
+        "Carvista"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-12T16:18:55.000Z",
+      "dateEnd": "2026-12-12T17:57:52.502Z",
+      "dateLabel": "12/13/2026, 3:18:55 AM - 12/13/2026, 4:57:52 AM",
+      "url": "https://carvis-sns.github.io/ipickle/?report=20261213-031855-lkrj",
+      "publishedBy": "carvis-SnS",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 91,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 20,
+        "avgEnemySize": 27
+      }
+    },
+    {
       "id": "20261214-032933-lvi7",
       "title": "Carvis Onachrono, Carvista",
       "commanders": [
